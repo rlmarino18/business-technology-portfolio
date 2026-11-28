@@ -564,214 +564,461 @@ Recommendations should be able to conclude:
 
 ---
 
+# Academic Integration
+
+Graduate study in Pace University's M.S. in Applied Artificial Intelligence program will serve as a structured learning engine for the technical capability tracks already defined in this portfolio.
+
+The portfolio will remain organized by demonstrated capability rather than by course number, semester, or academic assignment.
+
+Coursework should strengthen the existing progression:
+
+```text
+Foundations
+    ↓
+Python
+    ↓
+Data & Analytics
+    ↓
+Machine Learning
+    ↓
+Applied AI
+    ↓
+AI Systems
+    ↓
+Integrated Business & Technology Applications
+```
+
+Academic work should enter the portfolio only when it demonstrates meaningful capability through implementation, analysis, testing, evaluation, debugging, or business application.
+
+Routine homework, notes, quizzes, and isolated syntax exercises do not need to become permanent portfolio artifacts.
+
+---
+
+## Pace Coursework Integration
+
+### IS 612 — Introduction to Coding
+
+Primary portfolio location:
+
+`01-python-foundations/`
+
+Primary capabilities:
+
+- Python Syntax And Data Types
+- Conditionals And Control Flow
+- Loops
+- Functions
+- Lists And Dictionaries
+- File Handling
+- Error Handling
+- Modules
+- Object-Oriented Programming
+- Testing
+- Debugging
+- Defensive Programming
+
+Supporting exercises should demonstrate the ability to apply these concepts in small working systems rather than simply reproduce classroom examples.
+
+---
+
+### IS 613 — Database Management Systems
+
+Primary portfolio locations:
+
+`00-foundations/sql/`
+
+`02-data-analysis/`
+
+Primary capabilities:
+
+- Relational Database Concepts
+- Data Modeling
+- Tables And Relationships
+- Primary And Foreign Keys
+- SQL
+- Joins
+- Aggregation
+- Constraints
+- Normalization
+- Transactions
+- Database Design
+- Data Quality
+
+Database work should increasingly connect to realistic operational, analytical, product, or AI use cases.
+
+---
+
+### Later Applied AI Coursework
+
+Future coursework should feed the portfolio based on capability rather than course number.
+
+Expected destinations include:
+
+- `02-data-analysis/` — Data Analysis And Statistics
+- `03-machine-learning/` — Predictive Modeling And ML Evaluation
+- `04-applied-ai/` — LLMs, RAG, Evaluation, And AI Applications
+- `05-ai-systems/` — APIs, Deployment, Monitoring, Reliability, And Production Readiness
+- `06-featured-projects/` — Portfolio-Grade Integrated Business And Technology Work
+
+A graduate project should be promoted into `06-featured-projects/` only when it demonstrates substantial employer-facing value beyond the academic requirement.
+
+---
+
+# Current Portfolio Status
+
+## Completed Flagship Projects
+
+### Business Performance & Margin Improvement Diagnostic
+
+Status: **Complete**
+
+Primary capabilities demonstrated:
+
+- Business Performance Diagnosis
+- Revenue And Cost-Driver Analysis
+- Margin Analysis
+- Operating Leverage
+- Scenario Modeling
+- Payback Analysis
+- Initiative Prioritization
+- Executive Recommendation
+
+---
+
+### Strategic Growth & Operating Plan
+
+Status: **Complete**
+
+Primary capabilities demonstrated:
+
+- Strategic Analysis
+- Resource Allocation
+- Financial Modeling
+- Scenario Analysis
+- Capital Allocation
+- Prioritization
+- Operating Planning
+- Executive Decision Support
+
+---
+
+## Completed Supporting Projects
+
+### Executive Brief Generator
+
+Status: **Complete**
+
+Primary capabilities demonstrated:
+
+- LLM Workflow Design
+- Structured Extraction
+- Prompt Iteration
+- Evaluation
+- Regression Testing
+- Human Approval
+- Failure Analysis
+
+### Support Triage System
+
+Status: **Complete**
+
+Primary capabilities demonstrated:
+
+- Python
+- Deterministic Automation
+- Input Validation
+- Business Rules
+- SLA Logic
+- Testing
+- Failure Handling
+- AI-Versus-Rules Judgment
+
+---
+
+## In-Progress Supporting Project
+
+### Document Q&A RAG Assistant
+
+Status: **In Progress**
+
+Primary capabilities being developed:
+
+- Retrieval
+- Embeddings
+- Grounding
+- Reranking
+- RAG Evaluation
+- Failure Analysis
+- Evidence Quality
+
+---
+
+## Next Flagship Project
+
+### AI-Enabled Business Transformation
+
+Status: **Not Started**
+
+Primary capabilities to demonstrate:
+
+- Workflow Diagnosis
+- Process Redesign
+- Automation Assessment
+- AI Opportunity Evaluation
+- Systems Integration
+- Implementation Economics
+- Change Management
+- Governance
+- Benefits Realization
+
+---
+
 # Success Metrics
 
-Progress should be measured at multiple levels.
+Progress is measured by demonstrated capability rather than project count alone.
 
 ## Portfolio Outcomes
 
-- 1 completed flagship project
-- 1 completed supporting project
-- each project contains a clear product problem
-- each project contains measurable success criteria
-- each project contains a baseline
-- each flagship contains an evaluation framework
-- each flagship contains failure analysis
-- each flagship ends with a defensible product recommendation
+The portfolio should demonstrate:
+
+- Multiple Completed Business-Facing Flagship Projects
+- Multiple Supporting Technical Projects
+- Clear Business Or User Problems
+- Explicit Baselines
+- Measurable Success Criteria
+- Alternatives Considered Before Technology Selection
+- Economic Or Operational Value Analysis
+- Evaluation Frameworks
+- Failure-Mode Analysis
+- Human-Control Decisions Where Relevant
+- Defensible Business, Product, And Technical Recommendations
+
+Project quantity is secondary to depth, credibility, and demonstrated judgment.
 
 ---
 
 ## Technical Capability
 
-Progress is demonstrated through practical ability to:
+Progress should demonstrate the practical ability to:
 
-- write and explain Python
-- inspect and manipulate data
-- query structured data
-- use APIs
-- train and evaluate a basic ML model
-- build a basic RAG workflow
-- evaluate LLM outputs
-- understand tool calling and agentic workflows
-- explain deployment and reliability considerations
-
----
-
-## Solution Quality
-
-Depending on the project, metrics may include:
-
-- accuracy
-- precision
-- recall
-- F1 score
-- retrieval relevance
-- groundedness
-- hallucination rate
-- task success
-- latency
-- failure rate
-- human escalation rate
-- cost per request
-
-Thresholds should be defined by the use case rather than treated as universal targets.
+- Write And Explain Python
+- Debug And Refactor Small Applications
+- Validate Inputs And Handle Failures
+- Query Structured Data
+- Inspect And Analyze Operational Data
+- Use APIs And JSON
+- Train And Evaluate Basic ML Models
+- Build And Evaluate RAG Workflows
+- Evaluate LLM Outputs
+- Understand Tool Calling And Agentic Workflows
+- Reason About Deployment, Reliability, Latency, Cost, Security, And Monitoring
 
 ---
 
-## Business / Workflow Value
+## Learning Progression
+
+Technical capability should continue to be evaluated through four gates:
+
+1. **Concept Understanding** — Explain the concept and its trade-offs accurately.
+2. **Practical Application** — Apply it in a working implementation or analytical artifact.
+3. **Debugging & Failure Analysis** — Identify, diagnose, and correct failure modes.
+4. **Business & Product Judgment** — Explain how the technical choice affects user value, economics, reliability, cost, risk, or implementation.
+
+Course completion alone does not satisfy a capability gate.
+
+---
+
+## Business & Workflow Value
 
 Where applicable, projects should evaluate:
 
-- time saved
-- labor reduction
-- cost reduction
-- workflow throughput
-- error reduction
-- automation rate
-- decision quality
-- implementation ROI
+- Revenue Impact
+- Margin Impact
+- Cost Reduction
+- Time Saved
+- Labor Efficiency
+- Workflow Throughput
+- Error Reduction
+- Automation Rate
+- Customer Outcomes
+- Decision Quality
+- Implementation Cost
+- ROI
+- Payback
+- Operational Risk
 
 ---
 
 # Strategic Initiatives
 
-The portfolio uses three flagship business cases supported by applied-technology projects and recurring foundations work.
+The portfolio currently combines business-facing flagship projects with technical development and supporting applied-technology systems.
 
-| Initiative | Role | Primary Capability Signal |
-|---|---|---|
-| Business Performance & Margin Improvement Diagnostic | Flagship | Business analytics, operating economics, value creation |
-| Strategic Growth & Operating Plan | Flagship | Strategy, resource allocation, execution planning |
-| AI-Enabled Business Transformation | Flagship | Process improvement, technology judgment, implementation |
-| Executive Brief Generator | Supporting Applied Technology | Applied AI workflow design, validation, evaluation |
-| Document Q&A RAG Assistant | Supporting Technical AI | Retrieval, grounding, RAG evaluation, technical fluency |
-| Support Triage System | Supporting Foundations | Python, deterministic automation, validation, testing |
+| Initiative | Role | Status | Primary Capability Signal |
+|---|---|---|---|
+| Business Performance & Margin Improvement Diagnostic | Flagship | Complete | Business Analytics, Operating Economics, Value Creation |
+| Strategic Growth & Operating Plan | Flagship | Complete | Strategy, Resource Allocation, Execution Planning |
+| AI-Enabled Business Transformation | Flagship | Next | Process Improvement, Technology Judgment, Implementation |
+| Executive Brief Generator | Supporting Applied Technology | Complete | Applied AI Workflow Design, Validation, Evaluation |
+| Document Q&A RAG Assistant | Supporting Technical AI | In Progress | Retrieval, Grounding, RAG Evaluation, Technical Fluency |
+| Support Triage System | Supporting Foundations | Complete | Python, Deterministic Automation, Validation, Testing |
 
-Flagship projects do not replace foundations practice.
+Flagship work does not replace technical foundations.
 
-Every two to three sessions, development deliberately returns to foundations or an independent exercise.
-
-Foundations rotation:
-
-- Python
-- SQL
-- Data Analysis
-- Financial Analysis
-- Statistics
-- APIs / JSON
-- Git / Linux
-- AI Systems
-
-# Prioritization Logic
-
-Portfolio work should be prioritized based on:
-
-1. **Business relevance** — Does the work address a meaningful problem or improve understanding of value creation?
-2. **Learning value** — Does it build a capability required by later projects?
-3. **Evidence value** — Will it produce something meaningful to discuss or demonstrate?
-4. **Technical dependency** — Is the capability required before more advanced work can proceed?
-5. **Evaluation value** — Does the work help measure whether an approach actually works?
-6. **Effort** — Is the expected learning or portfolio value worth the time required?
-
-A simple prioritization model is:
-
-```text
-Priority =
-(Business Relevance × Capability Value × Evidence Value × Confidence)
-÷ Effort
-```
-
-The formula is directional rather than mathematically absolute.
-
-The important question is:
-
-> Why is this the highest-value capability or product problem to work on now?
+Graduate study, independent exercises, and project development should reinforce one another.
 
 ---
 
-# Roadmap Horizons
+# 2026–2027 Learning Priorities
 
-## Now — Business Performance + Foundations Retention
+## Priority 1 — Python And Database Foundations
 
-Primary initiative:
+Primary academic inputs:
 
-- Business Performance & Margin Improvement Diagnostic
+- Pace IS 612
+- Pace IS 613
 
-Primary foundations:
+Primary portfolio locations:
 
-- Data Analysis
-- Python
-- Financial Analysis
-- Statistics
-- SQL
-
-Operating cadence:
-
-- cumulative review at the beginning of learning sessions
-- flagship application when it reinforces the active concept
-- dedicated foundations / exercises session every two to three sessions
-- periodic independent challenge without a supplied implementation pattern
+- `01-python-foundations/`
+- `00-foundations/sql/`
+- `02-data-analysis/`
 
 Primary outcomes:
 
-- diagnose business performance using reported and calculated metrics
-- connect KPI movement to financial outcomes
-- strengthen Pandas and analytical fluency
-- build financial-statement and operating-economics literacy
-- retain prior Python and data-analysis concepts through independent exercises
+- Write Python With Increasing Independence
+- Explain Program Logic
+- Debug Common Failures
+- Structure Reusable Functions And Modules
+- Validate Data And Inputs
+- Understand Relational Data Models
+- Write SQL Queries
+- Work Across Multiple Related Tables
+- Connect Data Design To Application And AI Requirements
 
-## Next — Strategy, Resource Allocation & Operating Planning
+---
 
-Primary initiative:
+## Priority 2 — Data And Machine Learning Foundations
 
-- Strategic Growth & Operating Plan
+Primary portfolio locations:
 
-Primary foundations:
-
-- SQL
-- Financial Analysis
-- Statistics
-- scenario modeling
-- KPI design
-- structured strategic analysis
+- `02-data-analysis/`
+- `03-machine-learning/`
 
 Primary outcomes:
 
-- frame ambiguous management problems
-- evaluate competing initiatives
-- quantify ROI, payback, and resource requirements
-- reason about capital, headcount, technical capacity, time, and executive attention
-- build a credible 12–24 month operating plan
-- translate analysis into an executive recommendation
+- Inspect And Clean Data
+- Identify Data-Quality Problems
+- Perform Exploratory Analysis
+- Build Operational Baselines
+- Understand Features And Labels
+- Train Basic Predictive Models
+- Evaluate Precision, Recall, F1, And Error Trade-Offs
+- Compare ML Against Deterministic Alternatives
 
-## Later — AI-Enabled Business Transformation & Advanced Technology
+---
+
+## Priority 3 — Applied AI And Evaluation
+
+Primary portfolio locations:
+
+- `04-applied-ai/`
+- `06-featured-projects/05-document-qa-rag-assistant/`
+
+Primary outcomes:
+
+- Understand LLM Application Architecture
+- Build RAG Workflows
+- Evaluate Retrieval And Grounding
+- Diagnose Hallucination And Failure Modes
+- Compare Prompt, Model, And Retrieval Configurations
+- Define Human-Review Boundaries
+- Evaluate Quality, Cost, Latency, And Reliability
+
+---
+
+## Priority 4 — AI Systems And Production Readiness
+
+Primary portfolio location:
+
+- `05-ai-systems/`
+
+Primary outcomes:
+
+- Understand APIs And Service Architecture
+- Build Basic Application Interfaces
+- Understand Deployment Patterns
+- Reason About Observability
+- Define Reliability Expectations
+- Understand Cost Drivers
+- Identify Security And Governance Risks
+- Distinguish Prototype Quality From Production Readiness
+
+---
+
+## Priority 5 — Integrated AI-Enabled Business Transformation
 
 Primary initiative:
 
 - AI-Enabled Business Transformation
 
-Supporting technical initiatives:
-
-- Executive Brief Generator
-- Document Q&A RAG Assistant
-
-Primary foundations:
-
-- APIs / JSON
-- AI Systems
-- LLM application architecture
-- evaluation
-- governance
-- implementation economics
-- monitoring and reliability concepts
-
 Primary outcomes:
 
-- diagnose workflows before selecting technology
-- compare process redesign, automation, AI, and systems interventions
-- evaluate build / buy / no-build choices
-- quantify implementation economics and risk
-- plan adoption, change management, and benefits realization
-- maintain sufficient technical depth to work effectively with engineering and data teams
+- Diagnose Workflows Before Selecting Technology
+- Compare Process Redesign, Automation, AI, And Systems Interventions
+- Evaluate Build, Buy, And No-Build Alternatives
+- Quantify Implementation Economics
+- Define Adoption And Change Requirements
+- Establish Governance And Human-Control Mechanisms
+- Measure Benefits Realization
+- Translate Technical Findings Into Executive Recommendations
+
+---
+
+# Operating Cadence
+
+The learning system should follow:
+
+```text
+Learn
+    ↓
+Recall
+    ↓
+Practice
+    ↓
+Build
+    ↓
+Test
+    ↓
+Debug
+    ↓
+Explain
+    ↓
+Apply
+```
+
+Daily study activity does not need to appear in the repository.
+
+Permanent portfolio artifacts should be created when learning produces evidence of meaningful capability.
+
+The preferred progression is:
+
+```text
+Concept
+    ↓
+Exercise
+    ↓
+Independent Application
+    ↓
+Evaluation
+    ↓
+Portfolio Artifact
+    ↓
+Featured Project, If Justified
+```
+
+The goal is to use graduate study to deepen the technical capabilities already represented in the portfolio while preserving the portfolio's central identity:
+
+> **Business judgment. Technology-enabled value.**
 
 # Dependencies
 

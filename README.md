@@ -2,7 +2,7 @@
 
 ## Business judgment. Technology-enabled value.
 
-I connect business problems, product thinking, and technology to improve how organizations operate and create value. My experience spans the Marine Corps, AWS, and Amazon; my current work explores applied AI.
+I connect business problems, product thinking, and technology to improve how organizations operate and create value. My experience spans the Marine Corps, AWS, and Amazon; my current technical development includes graduate study in Applied Artificial Intelligence at Pace University.
 
 This portfolio documents how I approach business problems, develop and evaluate technology-enabled solutions, and translate technical capabilities into operational and economic value.
 
@@ -392,6 +392,10 @@ Demonstrates Python foundations, deterministic business rules, validation, modul
 # Foundations & Exercises
 
 Flagship work is intentionally alternated with foundations and independent exercises so project complexity does not outpace underlying capability.
+
+Graduate coursework is integrated into these capability tracks rather than organized separately by course number or semester. Pace University coursework provides structured development across Python, databases, data science, machine learning, and applied AI, while the repository remains organized around demonstrated technical capability and employer-relevant evidence.
+
+Routine assignments and study exercises are not automatically included. Work is retained when it demonstrates implementation, analysis, testing, debugging, evaluation, or meaningful business application.
 
 Core development areas:
 
