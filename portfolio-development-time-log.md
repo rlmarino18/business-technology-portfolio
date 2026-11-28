@@ -27,9 +27,9 @@ Multiple sessions may be completed on the same day, and gaps between sessions do
 | Python | 7.33 |
 | Data Analysis | 2.75 |
 | Machine Learning | 0.0 |
-| Applied AI | 1.0 |
+| Applied AI | 0.0 |
 | AI Systems | 0.0 |
-| **Total Learning Time** | **11.08** |
+| **Total Learning Time** | **10.08** |
 
 > Learning-area hours represent the technical capability developed during portfolio work. Project hours are tracked separately below because the same session may simultaneously contribute to both technical learning and a featured project. These totals should not be added together.
 
@@ -40,16 +40,80 @@ Multiple sessions may be completed on the same day, and gaps between sessions do
 | Project | Status | Hours |
 |---|---|---:|
 | Business Performance & Margin Improvement Diagnostic | Complete | 5.75 |
-| Strategic Growth & Operating Plan | Not Started | 0.0 |
+| Strategic Growth & Operating Plan | Complete | 2.00 |
 | AI-Enabled Business Transformation | Not Started | 0.0 |
 | Executive Brief Generator | Complete | 45.25 |
-| Document Q&A RAG Assistant | In Progress | 3.50 |
 | Support Triage System | Complete | 7.83 |
-| **Total Portfolio Project Time** |  | **62.33** |
+| **Total Portfolio Project Time** |  | **60.83** |
 
-> Portfolio project hours represent verified time invested in building, testing, evaluating, and documenting featured projects. Some projects began before the current structured session sequence; verified historical development time is included where an existing project time log is available.
+> Portfolio project hours represent verified or conservatively reconstructed time invested in building, testing, evaluating, and documenting featured projects. Historical development time may be reconstructed when supported by project logs, Git history, and file modification timestamps.
 
 > Technical Learning hours and Portfolio Project hours measure different dimensions of the work and should not be added together. Technical Learning currently reflects the structured learning sessions tracked in this portfolio, while Portfolio Project hours may also include verified development completed before those sessions began.
+
+---
+
+
+# Project Milestones
+
+These milestones preserve significant portfolio-development events. Duration is included when focused development time can be verified or conservatively reconstructed; otherwise it remains unlogged and excluded from time totals.
+
+## Strategic Growth & Operating Plan Completion
+
+**Date:** November 28, 2026  
+**Project:** Strategic Growth & Operating Plan  
+**Status:** Complete  
+**Duration:** 2 hours
+
+### Work Completed
+
+- Built the CAVA current-state growth and unit-economics analysis
+- Evaluated restaurant growth, same-store productivity, and restaurant-level margins
+- Analyzed G&A leverage, operating margin, pre-opening costs, and capital intensity
+- Built accelerated-expansion sensitivity scenarios
+- Built same-store productivity sensitivity scenarios
+- Built scalable-infrastructure sensitivity scenarios
+- Compared strategic alternatives across economic impact, capital requirements, risk, and time to value
+- Built a weighted prioritization scorecard
+- Stress-tested prioritization under Balanced, Growth-First, and Efficiency-First decision lenses
+- Developed a 12–24 month operating plan
+- Completed the executive recommendation
+- Documented assumptions, limitations, and evidence boundaries
+- Completed project QA and marked the flagship Complete
+
+### Key Lessons
+
+- Strategy is resource allocation under constraints
+- Growth quality matters as much as growth quantity
+- Scenario models support decisions rather than predict outcomes
+- Capital, management bandwidth, training, systems, and executive attention can all constrain growth
+- Recommendations should distinguish reported facts, calculations, assumptions, and judgment
+- A strong operating plan converts strategy into sequencing, metrics, decision rules, and adaptation
+
+---
+
+## Pace Applied AI Portfolio Integration
+
+**Date:** November 28, 2026  
+**Area:** Portfolio Architecture / Technical Development  
+**Status:** Complete  
+**Duration:** Unlogged
+
+### Work Completed
+
+- Integrated Pace Applied AI graduate study into the existing capability-based portfolio structure
+- Preserved the current Foundations → Python → Data → ML → Applied AI → AI Systems architecture
+- Updated the learning roadmap for the 2026–2027 development priorities
+- Mapped Pace Python and database coursework into existing technical capability tracks
+- Updated the Ticket Triage README to reflect demonstrated Python capability
+- Added graduate-study context to the employer-facing portfolio README
+- Preserved capability-based organization rather than creating course-number or semester folders
+
+### Key Lessons
+
+- Academic work should strengthen capability tracks rather than become a separate portfolio identity
+- Course completion is weaker evidence than demonstrated implementation capability
+- Portfolio artifacts should be retained when they demonstrate implementation, analysis, testing, debugging, evaluation, or business application
+- Graduate study should deepen the technical side of the existing Business & Technology portfolio rather than create a parallel academic repository
 
 ---
 
@@ -688,102 +752,8 @@ means:
 - fail-fast logic prevents unnecessary downstream processing
 - validation improves reliability and makes workflow failures easier to control
 
-### Session 9 — RAG Migration, Evaluation & Portfolio Reconciliation
 
-**Date:** October 2, 2026  
-**Duration:** 1 hour  
-**Project:** Document Q&A RAG Assistant  
-**Learning Area:** Applied AI
-
-## Objective
-
-Reconcile an existing RAG prototype with its public portfolio narrative by inspecting the implemented retrieval architecture, evaluation evidence, current limitations, and development history.
-
-## Work Completed
-
-- Migrated and reviewed the existing Document Q&A RAG Assistant
-- Inspected the implemented retrieval pipeline
-- Verified local embedding and ChromaDB retrieval architecture
-- Reviewed semantic retrieval and reranking behavior
-- Reviewed the existing controlled five-question retrieval evaluation
-- Identified the documented 4/5 initial retrieval baseline
-- Distinguished implemented capabilities from planned answer-generation features
-- Documented cross-page and chunk-boundary retrieval failure modes
-- Reframed the project as a retrieval-first RAG prototype
-- Reconciled the README with the actual implementation state
-- Added a structured evaluation narrative
-- Documented current bottlenecks and production-readiness gaps
-
-## Technical Concepts
-
-- Retrieval-Augmented Generation
-- document ingestion
-- text chunking
-- embeddings
-- vector search
-- ChromaDB
-- semantic retrieval
-- candidate retrieval
-- reranking
-- cross-encoders
-- source attribution
-- retrieval evaluation
-- Recall@K
-- Precision@K
-- Mean Reciprocal Rank
-- grounding
-- chunk-boundary failure
-- cross-page context
-- regression testing
-
-## Product Capability Developed
-
-Strengthened the ability to evaluate an AI product based on what the system actually implements rather than what its intended architecture claims.
-
-The project now clearly separates:
-
-    Retrieval Layer
-        ↓
-    Evaluation
-        ↓
-    Evidence Quality
-        ↓
-    Future Generation Layer
-
-This creates a more defensible product-development sequence because answer generation is intentionally deferred until retrieval quality is sufficiently understood.
-
-## Product Decision / Insight
-
-RAG quality is not primarily an LLM problem.
-
-If the retrieval system supplies incomplete, irrelevant, or poorly ranked evidence, a stronger generation model cannot reliably recover information that never entered its context.
-
-For this project, retrieval evaluation therefore precedes answer-generation development.
-
-## Failure Modes / Edge Cases
-
-The review identified several unresolved retrieval risks:
-
-- relevant evidence split between chunks
-- logical sections spanning PDF pages
-- correct evidence appearing with excessive surrounding context
-- relevant chunks retrieved but ranked too low
-- heuristic evidence selection removing useful information
-- small evaluation sets creating misleading confidence in retrieval quality
-
-## Lessons Learned
-
-- implementation evidence should determine portfolio claims
-- retrieval and generation quality should be evaluated separately
-- a successful retrieval result is not equivalent to a successful RAG answer
-- small evaluation sets are useful for development but not sufficient for production validation
-- reranking can improve relevance without fixing incomplete underlying chunks
-- architecture documentation should clearly distinguish current capability from planned capability
-
----
-
-
-### Session 10 — Value Validation & Defensive Business Rules
+### Session 9 — Value Validation & Defensive Business Rules
 
 **Date:** October 2, 2026  
 **Duration:** 30 minutes  
@@ -868,7 +838,7 @@ Testing exposed several data-quality risks:
 ---
 
 
-### Session 11 — Type Validation & Defensive Input Handling
+### Session 10 — Type Validation & Defensive Input Handling
 
 **Date:** October 3, 2026  
 **Duration:** 30 minutes  
@@ -955,7 +925,7 @@ Type validation therefore protects both business logic and system reliability.
 ---
 
 
-### Session 12 — Exceptions & Controlled Error Handling
+### Session 11 — Exceptions & Controlled Error Handling
 
 **Date:** October 5, 2026  
 **Duration:** 1.0 hour  
@@ -1060,7 +1030,7 @@ This demonstrates that graceful degradation must be paired with observability an
 ---
 
 
-### Session 13 — File I/O & Persistent Data
+### Session 12 — File I/O & Persistent Data
 
 **Date:** October 7, 2026  
 **Duration:** 1.0 hour  
@@ -1204,7 +1174,7 @@ Separating ingestion from processing reduces coupling and makes future integrati
 
 ## October 2026
 
-### Session 14 — Modules, Imports & Basic Testing
+### Session 13 — Modules, Imports & Basic Testing
 
 **Date:** October 11, 2026  
 **Area:** Python Foundations  
@@ -1237,7 +1207,7 @@ Strengthen the Support Triage System architecture through modularization, import
 
 ---
 
-### Session 15 — Support Triage v1 Completion
+### Session 14 — Support Triage v1 Completion
 
 **Date:** October 11, 2026  
 **Area:** Python Foundations / Portfolio Development  
@@ -1258,7 +1228,7 @@ Close the Support Triage System as a completed supporting portfolio project.
 
 ---
 
-### Session 16 — Business Performance Diagnostic & Pandas Foundations
+### Session 15 — Business Performance Diagnostic & Pandas Foundations
 
 **Date:** October 11, 2026  
 **Area:** Data Analysis  
@@ -1304,7 +1274,7 @@ Begin the Business Performance & Margin Improvement Diagnostic while applying in
 - kept findings preliminary rather than converting them into unsupported management recommendations
 - established reconciliation as a control before deeper analysis
 
-### Session 17 — Executive Brief Generator v1.0 Completion
+### Session 16 — Executive Brief Generator v1.0 Completion
 
 **Date:** October 12, 2026
 **Area:** Applied AI / Product Development
@@ -1354,7 +1324,7 @@ Complete and formally close Executive Brief Generator v1.0 as a validated portfo
 - closed v1.0 without adding nonessential features such as authentication, analytics, or production deployment infrastructure
 
 
-### Session 18 — Data Analysis Foundations & Toast Performance Analysis
+### Session 17 — Data Analysis Foundations & Toast Performance Analysis
 
 **Date:** October 12, 2026
 **Area:** Data Analysis
@@ -1420,7 +1390,7 @@ Continue Data Analysis foundations while immediately applying each concept to th
 
 ---
 
-### Session 19 — Gross Margin Decomposition
+### Session 18 — Gross Margin Decomposition
 
 **Date:** October 14, 2026
 **Area:** Data Analysis
@@ -1488,7 +1458,7 @@ Move from descriptive margin analysis toward diagnostic analysis by decomposing 
 - identified increasing Subscription exposure and declining Hardware & Services exposure as important structural contributors
 - preserved the distinction between mathematical decomposition and causal explanation
 
-### Session 20 — Business Performance & Margin Improvement Diagnostic Completion
+### Session 19 — Business Performance & Margin Improvement Diagnostic Completion
 
 **Date:** October 21, 2026
 **Area:** Business Analysis / Financial Modeling
@@ -1559,6 +1529,63 @@ Complete the Toast Business Performance & Margin Improvement Diagnostic by exten
 - preserved the distinction between attractive modeled economics and uncertain real-world attainability
 - concluded that management should combine operating discipline, higher-margin recurring-revenue growth, and selective improvement of structurally weak unit economics
 
+### Session 20 — Strategic Growth & Operating Plan Completion
+
+**Date:** November 6, 2026  
+**Area:** Strategy / Financial Modeling / Operating Planning  
+**Project:** Strategic Growth & Operating Plan  
+**Duration:** 2 hours
+
+### Objective
+
+Evaluate how CAVA should allocate capital and organizational capacity across restaurant expansion, same-store productivity, and scalable infrastructure over the next 12–24 months.
+
+### Work Completed
+
+- Built current-state growth and unit-economics analysis
+- Evaluated restaurant growth, same-store productivity, and restaurant-level margins
+- Analyzed G&A leverage, operating margin, pre-opening costs, and capital intensity
+- Built expansion, productivity, and infrastructure sensitivity models
+- Compared strategic alternatives
+- Built and stress-tested a weighted prioritization scorecard
+- Developed a 12–24 month operating plan
+- Completed the executive recommendation
+- Documented assumptions, limitations, and evidence boundaries
+- Completed project QA and portfolio documentation
+
+### Analytical Concepts
+
+- Strategic resource allocation
+- Unit economics
+- Capital intensity
+- Same-store productivity
+- Operating leverage
+- Scenario modeling
+- Sensitivity analysis
+- Weighted prioritization
+- Decision criteria
+- Portfolio strategy
+
+### Business & Product Application
+
+- Compared accelerated expansion, same-store productivity, and scalable infrastructure as competing uses of capital and organizational capacity
+- Prioritized same-store productivity while maintaining disciplined restaurant expansion
+- Treated infrastructure as an enabling investment rather than a standalone growth strategy
+- Stress-tested the recommendation under Balanced, Growth-First, and Efficiency-First decision lenses
+- Converted the strategic recommendation into a sequenced 12–24 month operating plan
+- Preserved the distinction between reported data, calculated metrics, assumptions, and management judgment
+
+### Key Lessons
+
+- Strategy is resource allocation under constraints
+- Growth quality matters as much as growth quantity
+- Scenario models support decisions rather than predict outcomes
+- Capital efficiency must not be claimed when implementation cost is unknown
+- Organizational capacity can constrain growth as much as capital
+- Operating plans require sequencing, metrics, decision rules, and adaptation
+
+---
+
 # Actual Time by Week
 
 ## Week Ending September 27, 2026
@@ -1576,11 +1603,11 @@ Complete the Toast Business Performance & Margin Improvement Diagnostic by exten
 | Category | Hours |
 |---|---:|
 | Python / Technical Learning | 4.00 |
-| Applied AI / Technical Learning | 1.00 |
+| Applied AI / Technical Learning | 0.00 |
 | Product / Jira | 1.00 |
 | Dedicated Portfolio Build Block | 0.0 |
 | Weekly Assessment | 0.0 |
-| **Total Focused Time** | **6.00** |
+| **Total Focused Time** | **5.00** |
 
 
 ## Week Ending October 11, 2026
@@ -1608,6 +1635,13 @@ Complete the Toast Business Performance & Margin Improvement Diagnostic by exten
 |---|---:|
 | Business Performance Diagnostic Completion | 3.00 |
 | **Total Focused Time** | **3.00** |
+
+## Week Ending November 8, 2026
+
+| Activity | Hours |
+|---|---:|
+| Strategic Growth & Operating Plan | 2.00 |
+| **Total Focused Time** | **2.00** |
 
 > Portfolio project hours overlap with technical-learning hours and are therefore tracked separately rather than added again to the weekly total.
 

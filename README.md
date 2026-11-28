@@ -304,7 +304,7 @@ Iteration
 
 # Featured Projects
 
-The portfolio is organized around three flagship business cases and three supporting applied-technology projects.
+The portfolio is organized around three flagship business cases and two supporting applied-technology projects.
 
 The flagship sequence reflects a practical management workflow:
 
@@ -369,18 +369,8 @@ Its role in the portfolio is to show that technology-enabled operating improveme
 
 ---
 
-## 5. Document Q&A RAG Assistant
 
-**Type:** Supporting Technical AI
-**Status:** In Progress
-
-Demonstrates retrieval, reranking, grounding, evaluation, failure-mode analysis, and technical understanding of RAG systems.
-
-Its role is technical fluency rather than primary career positioning.
-
----
-
-## 6. Support Triage System
+## 5. Support Triage System
 
 **Type:** Supporting Foundations / Process Automation
 **Status:** Complete

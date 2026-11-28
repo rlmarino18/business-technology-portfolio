@@ -115,7 +115,7 @@ The portfolio should demonstrate the ability to evaluate:
 - latency
 - cost
 
-This problem is addressed primarily through the **Document Q&A RAG Assistant**, where retrieval quality, grounding, reranking, failure behavior, and evidence quality are evaluated through controlled test cases.
+This remains an applied AI evaluation capability to be demonstrated through future retrieval and generative AI exercises using controlled test cases.
 
 ---
 
@@ -735,22 +735,6 @@ Primary capabilities demonstrated:
 
 ---
 
-## In-Progress Supporting Project
-
-### Document Q&A RAG Assistant
-
-Status: **In Progress**
-
-Primary capabilities being developed:
-
-- Retrieval
-- Embeddings
-- Grounding
-- Reranking
-- RAG Evaluation
-- Failure Analysis
-- Evidence Quality
-
 ---
 
 ## Next Flagship Project
@@ -859,7 +843,6 @@ The portfolio currently combines business-facing flagship projects with technica
 | Strategic Growth & Operating Plan | Flagship | Complete | Strategy, Resource Allocation, Execution Planning |
 | AI-Enabled Business Transformation | Flagship | Next | Process Improvement, Technology Judgment, Implementation |
 | Executive Brief Generator | Supporting Applied Technology | Complete | Applied AI Workflow Design, Validation, Evaluation |
-| Document Q&A RAG Assistant | Supporting Technical AI | In Progress | Retrieval, Grounding, RAG Evaluation, Technical Fluency |
 | Support Triage System | Supporting Foundations | Complete | Python, Deterministic Automation, Validation, Testing |
 
 Flagship work does not replace technical foundations.
@@ -922,7 +905,6 @@ Primary outcomes:
 Primary portfolio locations:
 
 - `04-applied-ai/`
-- `06-featured-projects/05-document-qa-rag-assistant/`
 
 Primary outcomes:
 
@@ -1191,17 +1173,6 @@ Run multiple scenarios and test whether the recommendation logic remains consist
 
 ---
 
-### Document Q&A RAG Assistant
-
-Assumption:
-
-> Retrieval-augmented generation can provide sufficiently relevant and grounded evidence for document-based question answering.
-
-Validation:
-
-Evaluate retrieval relevance, reranking quality, evidence completeness, grounding, failure behavior, latency, and cost across controlled test cases.
-
----
 
 ### Executive Brief Generator
 
